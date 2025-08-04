@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: #111;
+    padding: 1rem 0;
+    width: 100%;
+
+    border-bottom: 2px solid #1a5f1a;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #4ade80;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: #4ade80;
+}
+
+/* Hero Section */
+.hero {
+  
+    padding: 120px 0 80px;
+    text-align: center;
+
+      background: url(./images/NEWS-04.jpg)  center / contain no-repeat;
+  background-size: 100% 100%;
+   background-size: cover;
+   height: 80vh;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+  color: black;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  color: black;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #4ade80;
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #22c55e;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #4ade80;
+    border: 2px solid #4ade80;
+}
+
+.btn-secondary:hover {
+    background-color: #4ade80;
+    color: #000;
+}
+
+/* Matches Section */
+.matches {
+    padding: 80px 0;
+    background-color: #111;
+}
+
+.matches h2, .stats h2, .news h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #4ade80;
+}
+
+.match-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.match-card {
+    background-color: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+    transition: transform 0.3s ease;
+}
+
+
+.teams {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.team {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #4ade80;
+}
+
+.vs {
+    color: #888;
+}
+
+.score {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.status {
+    text-align: center;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: #dc2626;
+    color: white;
+    display: inline-block;
+    width: 100%;
+}
+
+
+/* Stats Section */
+.stats {
+    padding: 80px 0;
+    background-color: #0a0a0a;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.stat-card {
+    background-color: #1a1a1a;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #333;
+    transition: transform 0.3s ease;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #4ade80;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+/* News Section */
+.news {
+    padding: 80px 0;
+    background-color: #111;
+}
+
+.news-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.news-card {
+    background-color: #1a1a1a;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+    transition: transform 0.3s ease;
+}
+
+.news-card h3 {
+    color: #4ade80;
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
+}
+
+.news-card p {
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+}
+
+.news-date {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #333;
+    color: #888;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-primary, .btn-secondary {
+        width: 200px;
+    }
+    
+    .nav {
+        gap: 1rem;
+    }
+    
+    .match-cards, .stats-grid, .news-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
